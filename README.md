@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mahdi Panahandeh 👋
 
-<!--
-**mahdi-panahandeh/mahdi-panahandeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧪 Polymer Chemistry + 🤖 Machine Learning
 
-Here are some ideas to get you started:
+I'm a Polymer Chemistry student at University of Tehran 
+working at the intersection of materials science and 
+machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Research Focus
+- Polymer property prediction from molecular structure
+- Drug delivery optimization using ML
+- Graph Neural Networks for materials informatics
+- Uncertainty quantification for scientific ML
+
+### 🛠️ Technical Skills
+**ML/DL:** XGBoost, Random Forest, PyTorch, GNN, ChemBERTa  
+**Chemistry:** RDKit, polymer informatics, drug delivery  
+**Python:** pandas, numpy, matplotlib, sklearn  
+
+### 📊 Projects
+- 🧬 [Polymer Tg Prediction]
+- 💊 [PLGA Drug Release]
+
+
+### 📫 Contact
+- Email: mahdipanahandeh2@email.com
+- University of Tehran
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=default)
