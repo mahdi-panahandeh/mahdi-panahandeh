@@ -26,4 +26,4 @@ machine learning.
 - Email: mahdipanahandeh2@email.com
 - University of Tehran
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahdi-panahandeh&show_icons=true&theme=default)
